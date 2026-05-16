@@ -1,4 +1,4 @@
-# Retail Store-Analysis Excel Project
+# Retail Store Analysis Excel Project
 Retail Store Sales Analysis for FY 2025 using Excel — Dashboard covering sales trends, customer demographics, top states and order channels
 
 ## 📌 Objective
@@ -6,7 +6,7 @@ Analyzed retail store sales data for FY 2025 to identify sales trends,
 customer demographics, top performing states, and order channel performance.
 
 ## 📂 Dataset
-- Source: Retail store transaction records
+- Source: Synthetically generated dataset inspired by real retail transaction data from Kaggle
 - Records: 2,207 orders
 - Period: FY 2025
 - Tools Used: Microsoft Excel (Pivot Tables, Charts, Slicers, Dashboard)
